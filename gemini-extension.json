@@ -1,0 +1,12 @@
+{
+  "name": "monipix-flyer-maker",
+  "version": "1.0.0",
+  "description": "Create structured business promo, grand opening, real estate, workshop, and event flyers with crisp typography via Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://flyer-maker.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
